@@ -1,0 +1,24 @@
+# Environment
+python-dotenv
+
+# PDF parsing (preserves structure)
+pymupdf
+
+# Vector database
+chromadb
+
+# LangChain core and utilities
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+# OpenAI client
+openai
+
+# Streamlit for localhost UI
+streamlit
+
+# Helpers
+tqdm
+

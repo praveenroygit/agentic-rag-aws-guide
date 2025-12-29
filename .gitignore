@@ -1,0 +1,21 @@
+# ---- Environment variables ----
+.env
+
+# ---- Python virtual environment ----
+.venv/
+__pycache__/
+*.pyc
+
+# ---- Vector DB / embeddings ----
+vectorstore/
+chroma/
+
+# ---- Logs ----
+logs/
+
+# ---- Data ----
+data/*.pdf
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
